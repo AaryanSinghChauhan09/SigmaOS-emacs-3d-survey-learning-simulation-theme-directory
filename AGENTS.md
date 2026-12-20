@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-abs
+# AGENTS.md — SigmaOS-emacs-3d-survey-learning-simulation-theme-directory
 
 ## Build & Test
 
